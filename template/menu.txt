@@ -1,0 +1,14 @@
+========== NERD LIBRARY MENU ==========
+
+Hey ciao! Tu non sembri avere una vita!
+Benvenuto a Nerd Library!
+
+Choose a number:
+
+1. Add Book
+2. Sell a Book
+3. Book Info
+4. Update db
+5. Quit
+
+========================================

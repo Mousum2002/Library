@@ -1,0 +1,10 @@
+========================================
+               BOOK INFO
+========================================
+Title      		: {TITLE}
+Author     		: {AUTHOR}
+ISBN       		: {ISBN}
+Genre      		: {GENRE}
+Pages      		: {PAGES}
+Price      		: {PRICE}
+In stock   		: {STOCK}
